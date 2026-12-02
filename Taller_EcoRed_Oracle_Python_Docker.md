@@ -210,7 +210,7 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
 <img width="1919" height="991" alt="image" src="https://github.com/user-attachments/assets/f910a374-9744-4656-b1a6-bef2a7b0ec2d" />
-Se realiza la importacion del codigo dado por el profesor
+Se realiza la importacion del codigo dado por el profesor, se verifican los archivos y se copia el archivo `.env` poniendo la contraseña y cadena correspondiente
 
 
 ## Fase 4. Ejecutar y probar desde VS Code
@@ -227,13 +227,17 @@ py -3.12 -m venv .venv
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
-
+<img width="1919" height="673" alt="image" src="https://github.com/user-attachments/assets/0607a6d5-d583-4435-9fc6-7fb90d638eae" />
+Se descargar las dependencias necesarias de python para el funcionamiento del backend y frontend
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
 
+<img width="1919" height="1038" alt="image" src="https://github.com/user-attachments/assets/0b813f26-ad76-4316-8ef2-9f06fe7896b3" />
+
+Se verifica que el API este funcionando correctamente para subir los datos.
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
 ### Paso 4.3. Registrar una empresa
@@ -271,6 +275,11 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1438" height="668" alt="image" src="https://github.com/user-attachments/assets/dafa5000-eb8e-4e0d-90ae-dc64950e9bc0" />
+<img width="1430" height="645" alt="image" src="https://github.com/user-attachments/assets/9ca25dab-0549-42a6-9195-0c1ae5c22bc2" />
+Se verifican los registros por las tablas unicas, y luego se verifica que este correcto el registro relacionado:
+
+<img width="1427" height="569" alt="image" src="https://github.com/user-attachments/assets/cf2c18f0-d048-4798-8883-372778628e84" />
 
 Comprueba la relación entre ambas tablas:
 
