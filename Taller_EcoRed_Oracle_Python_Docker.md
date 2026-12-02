@@ -288,6 +288,8 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1433" height="682" alt="image" src="https://github.com/user-attachments/assets/5d90a803-1a17-4380-9397-1722927a4f94" />
+Se verifica la relacion correcta de las tablas.
 
 Detén el backend con `Ctrl+C`.
 
