@@ -309,6 +309,9 @@ COPY frontend/ frontend/
 EXPOSE 5000
 CMD ["python", "app.py"]
 ```
+<img width="1565" height="433" alt="image" src="https://github.com/user-attachments/assets/b243360a-577f-4f4c-952c-5e70443e7e96" />
+
+Se crea el archivo dockerfile para poder crear la imagen, del contenedor y subirla.
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
@@ -323,11 +326,16 @@ docker images
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
+<img width="1282" height="606" alt="image" src="https://github.com/user-attachments/assets/7298d71a-0edc-49db-bce1-322ee755f343" />
+Se crea la imagen para ejecutar el contenedor correspondiente y se verifica la creacion correcta.
+
 ### Paso 5.3. Ejecutar el contenedor
 
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
+<img width="1741" height="207" alt="image" src="https://github.com/user-attachments/assets/df384865-c3e2-474b-95c7-d3659da59f3f" />
+Se ejecuta el contenedor correspondiente para la imagen y poder probar la persistencia de datos por medio de docker stop y docker start y por medio del env se sube las variables
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
@@ -343,6 +351,10 @@ docker start ecored-container
 ```
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
+
+<img width="1919" height="990" alt="image" src="https://github.com/user-attachments/assets/625a4256-d554-48c3-9cc4-ec2f5aa524a0" />
+
+Por ultimo se realiza la verificacion de la persistencia de datos luego del stop y start. Se prueba el puerto 8080 y se realiza la finalizacion del taller
 
 ## Reto y entregable
 
