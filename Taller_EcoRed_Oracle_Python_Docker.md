@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker Wilmar Tovar
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
@@ -147,7 +147,7 @@ SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
 
-Al principio estarán vacías. Comprueba también que pertenecen al usuario conectado:
+Al principio estarán vacías. Comprueba también que pertenecen al usuario conect    ado:
 
 ```sql
 SELECT table_name FROM user_tables
@@ -208,6 +208,10 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+
+<img width="1919" height="991" alt="image" src="https://github.com/user-attachments/assets/f910a374-9744-4656-b1a6-bef2a7b0ec2d" />
+Se realiza la importacion del codigo dado por el profesor
+
 
 ## Fase 4. Ejecutar y probar desde VS Code
 
